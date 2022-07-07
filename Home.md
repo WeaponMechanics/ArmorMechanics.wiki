@@ -1,7 +1,7 @@
 ## Modules
-* [Armor Sets]
-* [Armor Items]
-* [Bonus Effects]
+* [Armor](Armor)
+* [Armor Sets](Armor-Sets)
+* [Bonus Effects](Bonus-Effects)
 
 ## Information
 ArmorMechanics is an addon for [WeaponMechanics](https://www.spigotmc.org/resources/.99913/)
@@ -27,8 +27,8 @@ you will be able to add/change configurations.
 
 First, make sure *BOTH* `WeaponMechanics` and `MechanicsCore` are installed and running on your server. If they are red in `/plugins`, you can ask for help [here](https://discord.gg/ERVgpfg).
 
-If there is an error in your config, chances are, WeaponMechanics is trying to tell you which mistake you made. 
-Look in console for lines starting with `[Server thread/ERROR]: [WeaponMechanics]`, as these will give you more 
+If there is an error in your config, chances are, ArmorMechanics is trying to tell you which mistake you made. 
+Look in console for lines starting with `[Server thread/ERROR]: [ArmorMechanics]`, as these will give you more 
 information about what went wrong.
 
 Sometimes, an error can also be a YAML formatting issue. Make sure to use notepad++ to edit `.yml` files! Common issues:
@@ -45,8 +45,8 @@ so we can help fix your issue.
 
 > **Can you add more sets of armor?**
 
-No, but you can! If you use this wiki, you can create your own sets of armor 
-that are specialized for your server. 
+No, but **you** can! If you use this wiki, you can create your own sets of armor 
+that are specialized for your server. Besides, your own custom armor is far more cool.
 
 > **I think I found a bug, where can I report it?**
 
