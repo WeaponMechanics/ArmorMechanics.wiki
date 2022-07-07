@@ -1,7 +1,7 @@
 The following config may only be used in the Server > plugins > ArmorMechanics > Armor.yml file. ArmorMechanics does not allow you to use any additional files. 
 
 ```yaml
-Armor:
+ArmorTitle:
   Type: <Material>
   Name: <String>
   Lore:
@@ -30,6 +30,9 @@ Armor:
 
   Bonus_Effects: <BonusEffects>
 ```
+#### `ArmorTitle`
+This is the name of your armor. It must be unique. You can get your armor using `/am get ArmorTitle` (Replace ArmorTitle) with your
+unique name. 
 
 #### `Type`: \<String\>
 This is the material of your item, e.g. `diamond_hoe`. This is not case-sensitive. **NEVER USE MAGIC NUMBERS**.
