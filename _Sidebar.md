@@ -1,3 +1,5 @@
 > ### [[Home]]
 # Modules
-  * [[Information]]
+  * [Armor](Armor)
+  * [Armor Sets](Armor-Sets)
+  * [Bonus Effects](Bonus-Effects)
