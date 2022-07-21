@@ -6,3 +6,4 @@
 
 # Other
   * [Developer API](API)
+  * [Mythic Mobs](Mythic-Mobs)
