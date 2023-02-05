@@ -1,4 +1,4 @@
-The following config may only be used in the Server > plugins > ArmorMechanics > Armor.yml file. ArmorMechanics does not allow you to use any additional files. 
+The following config may only be used in the `Server > plugins > ArmorMechanics > Armor.yml` file. ArmorMechanics does not allow you to use any additional files. 
 
 ```yaml
 ArmorTitle:
@@ -9,6 +9,7 @@ ArmorTitle:
     - <etc> 
   Durability: <Integer>
   Unbreakable: <true/false>
+  Custom_Model_Data: <Integer>
   Skull_Owning_Player: <String>
   Enchantments:
     - <Enchantment>-<Level>
@@ -48,14 +49,14 @@ This is the display name for your item, like renaming your item in an anvil. You
 This is the lore of your item. There can be as many lines as you want. You can use [color codes](https://github.com/WeaponMechanics/MechanicsMain/wiki/General#message-color-codes).
 
 #### `Durability`: \<Integer\> 
-How damaged your item is. Make sure you only use this with things that can be damaged (bows, tools, swords, fishing rod).
+How damaged your item is. Make sure you only use this with things that can be damaged (bows, tools, swords, fishing rods).
 
 #### `Unbreakable`: \<Boolean\>
 Sets if your weapon is unbreakable by vanilla durability. Note that this will ignore the `Durability` option. 
 
 #### `Custom_Model_Data`: \<Integer\>
 Sets the [custom model data](https://www.planetminecraft.com/forums/communities/texturing/new-1-14-custom-item-models-tuto-578834/)
-introduced in minecraft 1.14. Note that Minecraft does not allow 3D models to be applied to worn armor (unless you are using Optifine).
+introduced in minecraft 1.14. Minecraft does not allow 3D models to be applied to worn armor (unless you use Optifine).
 
 #### `Hide_Flags`: \<Boolean\>
 Hides all item flags (Enchantments, Attributes, Unbreakable, Destroys, Placed on, Potion effects, Dye color).
@@ -71,12 +72,12 @@ enchantments, please look [here](https://github.com/WeaponMechanics/MechanicsMai
 Example:
 ```yaml
   Enchantments:
-  - "sharpness-5"
-  - "smite-5"
+  - "sharpness 5"
+  - "smite 5"
 ```
 
 #### `Attributes`: 
-The format is `attribute-value-slot`. 
+The format is `attribute value slot`. 
 When you don't define slot, the attribute will be applied no matter which
 slot it is in. For armor, it is recommended that you always define the slot. 
 
@@ -156,4 +157,4 @@ The following creates a recipe like an emerald sword
 ```
 
 #### `Bonus_Effects`
-The [Bonus Effects](#Bonus_Effects) that are applied to the player when they wear the armor. 
+The [Bonus Effects](#Bonus_Effects) are applied to players when they wear the armor. 
