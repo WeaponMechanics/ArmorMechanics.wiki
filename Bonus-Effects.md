@@ -1,29 +1,28 @@
 ```yaml
   Bonus_Effects:
     Potion_Effects:
-      - <PotionEffectType>-<Amplifier>
-      - <PotionEffectType>-<Amplifier>-<Ambient>-<HideParticles>-<Icon>
+      - <PotionMechanic>
     Immune_Potion:
       - <PotionEffectType>
     Bullet_Resistance:
       Base: <Percentage>
       Per_Weapon:
         - <WeaponTitle> <Percentage>
-    Equip_Mechanics: <MechanicsSerializer>
-    Dequip_Mechanics: <MechanicsSerializer>
-    Damage_Mechanics: <MechanicsSerializer>
+    Equip_Mechanics: <Mechanics>
+    Dequip_Mechanics: <Mechanics>
+    Damage_Mechanics: <Mechanics>
 ```
 #### `Potion_Effects`
-Any potions effects here will be given to the player when worn. Here is a 
-[list of potion effects for your version](https://github.com/WeaponMechanics/MechanicsMain/wiki/References#Potion-Effects). 
+See the [PotionMechanic](https://github.com/WeaponMechanics/MechanicsMain/wiki/PotionMechanic) for more information.
 
-`Amplifier` is which level of the potion to use. Make sure that `Amplifier` is between 1 and 255.  
-`Ambient` is `true/false`. Using true adds more particles.  
-`HideParticles` is `true/false`. Using true hides all particles.  
-`Icon` is `true/false`. Using false hides the icon.  
+```yaml
+    Potion_Effects:
+      - "Potion{potion=WATER_BREATHING}"
+```
+
 
 #### `Immune_Potion`
-The player with this effect cannot be effected by potion effects of any level on this list. Here is a
+Potion effects of any level on this list cannot affect the player. Here is a
 [list of potion effects for your version](https://github.com/WeaponMechanics/MechanicsMain/wiki/References#Potion-Effects). 
 
 #### `Bullet_Resistance`
@@ -41,11 +40,11 @@ resistance, you can add them to the `Per_Weapon` list. Here is a simple example:
 #### `Mechanics`
 If you are unfamiliar with Mechanics, it is a complex system designed for WeaponMechanics that allows you to
 send messages/titles/sounds/potion effects/fireworks/etc. You can use Mechanics to tell the player that they equipped
-armor, or simply play a sound. Maybe you want to set off a firework, since you are a bit more flashy. 
+armor, or play a sound. Maybe you want to set off a firework.
 
 `Equip_Mechanics` are played when the bonus effect is applied to the player.  
 `Dequip_Mechanics` are played when the bonus effect is removed from the player.  
 `Damage_Mechanics` are played when the player is damaged. 
 
-See the wiki for [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/General#mechanics) for more instructions
+See the wiki for [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/Mechanics) for more instructions
 on how to configure them. 
