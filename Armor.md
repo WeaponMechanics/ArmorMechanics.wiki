@@ -16,6 +16,8 @@ ArmorTitle:
   Attributes:
     - <Attribute>-<Amount>-<Slot>
   Leather_Color: <Color>
+  Trim_Pattern: <Pattern>
+  Trim_Material: <Material>
   Deny_Use_In_Crafting: <true/false>
   Recipe:
     Shape:
@@ -108,6 +110,18 @@ Example:
 
 #### `Leather_Color`: \<Color\>
 See [color serializer](https://github.com/WeaponMechanics/MechanicsMain/wiki/General#Color-Serializer).
+
+#### `Trim_Pattern`: \<Pattern\>
+Choose one of: `COAST`, `DUNE`, `EYE`, `HOST`, `RASIER`, `RIB`, `SENTRY`, `SHAPER`, `SILENCE`, `SNOUT`, `SPIRE`, `TIDE`, `VEX`, `WARD`, `WAYFINDER`, or `WILD`.
+
+Check [Spigot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html) for the most up-to-date list.
+
+Check [fandom](https://minecraft.fandom.com/wiki/Smithing_Template#Armor_trim_patterns) for what the patterns look like.
+
+#### `Trim_Material`: \<Material\>
+Choose one of: `AMETHYST`, `COPPER`, `DIAMOND`, `EMERALD`, `GOLD`, `IRON`, `LAPIS`, `NETHERITE`, `QUARTZ`, `REDSTONE`. 
+
+Check [Spigot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimMaterial.html) for the most up-to-date list.
 
 #### `Deny_Use_In_Crafting`: \<Boolean\>
 If `true` this item can't be used in any kind of crafting.  
